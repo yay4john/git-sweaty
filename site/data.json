@@ -8657,6 +8657,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21016668581",
       "year": 2026
+    },
+    {
+      "date": "2026-11-21",
+      "hour": 7,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21073816326",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16467,6 +16476,15 @@
           "distance": 6593.6,
           "elevation_gain": 53.0,
           "moving_time": 2109.0
+        },
+        "2026-11-21": {
+          "activity_ids": [
+            "21073816326"
+          ],
+          "count": 1,
+          "distance": 10698.0,
+          "elevation_gain": 43.0,
+          "moving_time": 3478.0
         }
       },
       "StandUpPaddling": {
@@ -16749,7 +16767,7 @@
       }
     }
   },
-  "generated_at": "2026-11-20T22:05:33.068105+00:00",
+  "generated_at": "2026-11-21T20:44:38.882077+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/34397119",
   "repo": "yay4john/git-sweaty",
