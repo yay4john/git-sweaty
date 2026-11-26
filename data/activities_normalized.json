@@ -12543,5 +12543,18 @@
     "start_date_local": "2026-11-24T17:38:15Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-26",
+    "distance": 5128.0,
+    "elevation_gain": 7.0,
+    "id": "21134924604",
+    "moving_time": 1758.0,
+    "name": "Turkey Trot",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-26T09:01:07Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

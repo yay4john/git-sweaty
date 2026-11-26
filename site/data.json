@@ -8684,6 +8684,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21115095590",
       "year": 2026
+    },
+    {
+      "date": "2026-11-26",
+      "hour": 9,
+      "name": "Turkey Trot",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21134924604",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16521,6 +16530,15 @@
           "distance": 8115.7,
           "elevation_gain": 14.0,
           "moving_time": 2756.0
+        },
+        "2026-11-26": {
+          "activity_ids": [
+            "21134924604"
+          ],
+          "count": 1,
+          "distance": 5128.0,
+          "elevation_gain": 7.0,
+          "moving_time": 1758.0
         }
       },
       "StandUpPaddling": {
@@ -16803,7 +16821,7 @@
       }
     }
   },
-  "generated_at": "2026-11-25T23:27:31.319589+00:00",
+  "generated_at": "2026-11-26T23:27:25.227095+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/34397119",
   "repo": "yay4john/git-sweaty",
