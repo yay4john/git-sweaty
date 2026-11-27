@@ -8693,6 +8693,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21134924604",
       "year": 2026
+    },
+    {
+      "date": "2026-11-27",
+      "hour": 9,
+      "name": "Donut Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21145131414",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16539,6 +16548,15 @@
           "distance": 5128.0,
           "elevation_gain": 7.0,
           "moving_time": 1758.0
+        },
+        "2026-11-27": {
+          "activity_ids": [
+            "21145131414"
+          ],
+          "count": 1,
+          "distance": 4982.0,
+          "elevation_gain": 10.0,
+          "moving_time": 1561.0
         }
       },
       "StandUpPaddling": {
@@ -16821,7 +16839,7 @@
       }
     }
   },
-  "generated_at": "2026-11-26T23:27:25.227095+00:00",
+  "generated_at": "2026-11-27T23:10:49.656638+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/34397119",
   "repo": "yay4john/git-sweaty",
