@@ -8720,6 +8720,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21240804383",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 17,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21268263900",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16593,6 +16602,15 @@
           "distance": 16679.0,
           "elevation_gain": 70.0,
           "moving_time": 5472.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21268263900"
+          ],
+          "count": 1,
+          "distance": 10730.0,
+          "elevation_gain": 106.0,
+          "moving_time": 3937.0
         }
       },
       "StandUpPaddling": {
@@ -16875,7 +16893,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:14:01.146706+00:00",
+  "generated_at": "2026-12-08T03:57:47.856595+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/34397119",
   "repo": "yay4john/git-sweaty",
