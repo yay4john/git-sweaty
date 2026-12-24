@@ -8756,6 +8756,15 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21400684132",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 10,
+      "name": "Morning Trail Run",
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "url": "https://www.strava.com/activities/21458346726",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16932,6 +16941,15 @@
           "distance": 20648.0,
           "elevation_gain": 451.0,
           "moving_time": 9303.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21458346726"
+          ],
+          "count": 1,
+          "distance": 10798.9,
+          "elevation_gain": 364.0,
+          "moving_time": 4616.0
         }
       },
       "Walk": {
@@ -16947,7 +16965,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:24:56.009656+00:00",
+  "generated_at": "2026-12-24T20:26:44.989057+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/34397119",
   "repo": "yay4john/git-sweaty",

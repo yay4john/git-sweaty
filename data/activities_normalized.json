@@ -12647,5 +12647,18 @@
     "start_date_local": "2026-12-18T14:52:12Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 10798.9,
+    "elevation_gain": 364.0,
+    "id": "21458346726",
+    "moving_time": 4616.0,
+    "name": "Morning Trail Run",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-24T10:57:26Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
