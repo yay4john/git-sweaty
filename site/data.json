@@ -8765,6 +8765,15 @@
       "type": "TrailRun",
       "url": "https://www.strava.com/activities/21458346726",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 17,
+      "name": "Afternoon Swim",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21480231681",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16903,6 +16912,15 @@
           "distance": 1000.0,
           "elevation_gain": 0.0,
           "moving_time": 1661.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21480231681"
+          ],
+          "count": 1,
+          "distance": 1300.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2050.0
         }
       },
       "TrailRun": {
@@ -16965,7 +16983,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:15:33.954575+00:00",
+  "generated_at": "2026-12-27T19:23:35.568323+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/34397119",
   "repo": "yay4john/git-sweaty",

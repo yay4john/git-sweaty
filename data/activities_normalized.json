@@ -12660,5 +12660,18 @@
     "start_date_local": "2026-12-24T10:57:26Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 1300.0,
+    "elevation_gain": 0.0,
+    "id": "21480231681",
+    "moving_time": 2050.0,
+    "name": "Afternoon Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-26T17:23:07Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
